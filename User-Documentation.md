@@ -1,5 +1,3 @@
-# User's Documentation
-
 # PART 1: Main Information (General Public)
 
 This section is designed to present the project in a clear and accessible way for everyone.
